@@ -10,6 +10,7 @@ const productRoutes = require("./routes/productRoutes");
 const cartRoutes = require("./routes/cartRoutes");
 
 const app = express();
+console.log("MONGO_URL =", process.env.MONGO_URL);
 
 
 app.use(cors());

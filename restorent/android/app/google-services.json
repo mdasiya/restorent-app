@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810558685073",
+    "project_id": "organic-shop-8098d",
+    "storage_bucket": "organic-shop-8098d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810558685073:android:6798ea7bdee4ea4226e430",
+        "android_client_info": {
+          "package_name": "com.example.restorent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbD8ae2wuv3gBysg1AXNzb1zUl_dqfrrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
